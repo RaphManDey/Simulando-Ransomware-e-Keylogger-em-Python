@@ -1,12 +1,11 @@
-# Simulando-Ransomware-e-Keylogger-em-Python-Estudo-de-Blue-Team
+# Simulando-Ransomware-e-Keylogger-em-Python — Estudo-de-Blue-Team
 Estudo educacional sobre ransomware e keylogger em Python, com foco em detecção, defesa e MITRE ATT&amp;CK (projeto da trilha de SOC).
 
 # Simulação de Malware em Ambiente Controlado — Estudo Educacional
 
 ## ⚠️ Aviso Importante
 Este repositório tem fins **exclusivamente educacionais**, desenvolvido como parte
-de um desafio de aprendizagem (DIO) voltado para formação em SOC (Security
-Operations Center). Todo o estudo foi realizado em ambiente isolado, sem acesso
+de um desafio de aprendizagem. Todo o estudo foi realizado em ambiente isolado, sem acesso
 a dados reais, redes de terceiros ou sistemas de produção. Não há aqui nenhuma
 ferramenta funcional de ataque, captura furtiva de dados ou exfiltração automática.
 
