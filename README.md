@@ -1,5 +1,5 @@
 # Simulando Ransomware e Keylogger em Python
-Estudo educacional sobre ransomware e keylogger em Python, com foco em detecção, defesa e MITRE ATT&amp;CK (projeto da trilha de SOC).
+Estudo educacional sobre ransomware e keylogger em Python(trilha de SOC).
 
 # Simulação de Malware em Ambiente Controlado — Estudo Educacional
 
@@ -20,7 +20,7 @@ detecta, investiga e responde a esse tipo de ameaça.
 |---|---|
 | [`ransomware.md`](./ransomware.md) | Como o ransomware funciona, o que foi testado e o script estudado |
 | [`keylogger.md`](./keylogger.md) | Como o keylogger funciona, o que foi testado e as bibliotecas estudadas |
-| [`defesa.md`](./defesa.md) | Reflexão sobre detecção, prevenção e mapeamento MITRE ATT&CK |
+| [defesa.md](./defesa.md) | 🚧 Em construção — reflexão sobre detecção, prevenção e MITRE ATT&CK |
 
 ## 🛠️ Tecnologias estudadas
 - Python 3
