@@ -2,7 +2,7 @@
  
 ---
  
-## 📝 O que é o programa
+## 📝 O que é o projeto
  
 Este projeto é uma **simulação educacional de keylogger**, desenvolvida em Python para demonstrar conceitos relacionados ao monitoramento de entradas de teclado e à segurança da informação. O objetivo é compreender como esse tipo de ameaça funciona e estudar formas de identificação e prevenção.
  
@@ -10,7 +10,7 @@ A simulação utiliza **entradas fictícias**, sem registrar teclas digitadas pe
  
 ---
  
-## ⌨️ Como funciona a simulação
+## ⌨️ Como funciona o keylogger
  
 Um keylogger é um tipo de software que registra as teclas pressionadas em um dispositivo. Em situações maliciosas, pode ser utilizado para capturar informações confidenciais, como senhas e dados pessoais.
  
