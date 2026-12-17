@@ -22,13 +22,13 @@ Neste projeto, o comportamento é representado de maneira controlada, utilizando
  
 O projeto utiliza a biblioteca pynput para trabalhar com eventos do teclado e identificar as teclas pressionadas.
  
-- **`from pynput import keyboard:`** importa os recursos necessários para trabalhar com eventos do teclado.
-- **IGNORAR:** define uma lista de teclas modificadoras, como Shift, Ctrl, Alt e Caps Lock, que não devem ser consideradas no registro.
-- **on_press(key):** função responsável por tratar os eventos de pressionamento das teclas.
-- **key.char:** permite identificar caracteres de teclas comuns.
-- **except AttributeError:** trata teclas especiais que não possuem o atributo char.
-- **keyboard.Key.space, keyboard.Key.enter e keyboard.Key.tab:** permitem identificar teclas especiais, como espaço, Enter e Tab.
-- **log.txt:** arquivo utilizado para armazenar os registros produzidos pelo programa.
+- **`from pynput import keyboard`:** importa os recursos necessários para trabalhar com eventos do teclado.
+- **`IGNORAR`:** define uma lista de teclas modificadoras, como Shift, Ctrl, Alt e Caps Lock, que não devem ser consideradas no registro.
+- **`on_press(key)`:** função responsável por tratar os eventos de pressionamento das teclas.
+- **`key.char`:** permite identificar caracteres de teclas comuns.
+- **`except AttributeError`:** trata teclas especiais que não possuem o atributo char.
+- **`keyboard.Key.space, keyboard.Key.enter e keyboard.Key.tab`:** permitem identificar teclas especiais, como espaço, Enter e Tab.
+- **`log.txt`:** arquivo utilizado para armazenar os registros produzidos pelo programa.
  
 ---
  
