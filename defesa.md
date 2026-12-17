@@ -73,7 +73,8 @@ Backup é a última linha de defesa: se todas as outras camadas falharem e os da
 - Desativar pastas compartilhadas e área de transferência, e cortar o acesso à internet e à rede local.
 - Criar um *snapshot* antes e restaurar depois.
 - **Análise estática:** examinar o arquivo sem executar. **Análise dinâmica:** executar e observar o comportamento.
-- Atenção: alguns malwares percebem que estão em uma VM e mudam de comportamento.
+
+- **Atenção**: alguns malwares percebem que estão em uma VM e mudam de comportamento.
  
 ---
  
