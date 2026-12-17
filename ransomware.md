@@ -22,7 +22,5 @@ No bloco principal, o programa verifica se chave.key existe e, se não existir, 
 - Gerar uma nova chave após a criptografia torna os arquivos anteriores irrecuperáveis.
 - O arquivo original é sobrescrito sem backup.
 
-Esses pontos reforçam a importância de backups offline e de monitoramento de arquivos em massa, detalhados em `defesa.md`.
-
 ## 📌 Resumo
 O programa demonstra a criptografia simétrica: a mesma chave secreta criptografa e descriptografa os dados.
