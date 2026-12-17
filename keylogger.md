@@ -22,7 +22,7 @@ Neste projeto, o comportamento é representado de maneira controlada, utilizando
  
 O projeto utiliza a biblioteca pynput para trabalhar com eventos do teclado e identificar as teclas pressionadas.
  
-- **from pynput import keyboard:** importa os recursos necessários para trabalhar com eventos do teclado.
+- **`from pynput import keyboard:`** importa os recursos necessários para trabalhar com eventos do teclado.
 - **IGNORAR:** define uma lista de teclas modificadoras, como Shift, Ctrl, Alt e Caps Lock, que não devem ser consideradas no registro.
 - **on_press(key):** função responsável por tratar os eventos de pressionamento das teclas.
 - **key.char:** permite identificar caracteres de teclas comuns.
