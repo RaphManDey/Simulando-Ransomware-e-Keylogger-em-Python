@@ -30,7 +30,6 @@ detecção, sem disponibilizar o programa completo.
 **O que está no repositório:**
 - Descrição do funcionamento do ransomware e do keylogger (`ransomware.md`, `keylogger.md`)
 - Reflexão sobre detecção, prevenção e mapeamento MITRE ATT&CK (`defesa.md`)
-- Capturas de tela do teste em ambiente isolado, antes e depois da cifragem (pasta `/images`)
 
 **O que foi mantido fora:** o código funcional do ransomware e do keylogger, a
 chave gerada nos testes e qualquer pasta com dados de teste. Isso segue o princípio
