@@ -84,5 +84,21 @@ Backup é a última linha de defesa: se todas as outras camadas falharem e os da
  
 ---
  
-## 🎯 Conclusão
+## 🗺️ Mapeamento MITRE ATT&CK
+ 
+Técnicas relacionadas ao que foi estudado neste repositório:
+ 
+| Tática | Técnica (ID) | Onde aparece no estudo |
+|---|---|---|
+| Acesso inicial | Phishing (T1566) | Forma mais comum de entrega de ransomware e keylogger |
+| Execução | User Execution (T1204) | A vítima executa o arquivo malicioso |
+| Impacto | Data Encrypted for Impact (T1486) | Criptografia dos arquivos pelo ransomware |
+| Impacto | Inhibit System Recovery (T1490) | Ransomwares que tentam apagar backups e cópias de sombra |
+| Coleta | Input Capture (T1056) | Captura de teclas pelo keylogger |
+| Exfiltração | Exfiltration Over Web Service / Alternative Protocol (T1567 / T1048) | Envio dos dados capturados para fora do ambiente |
+| Defense Evasion | Virtualization/Sandbox Evasion (T1497) | Malwares que mudam de comportamento ao detectar uma VM |
+ 
+---
+
+ ## 🎯 Conclusão
 O conhecimento é o que faz as camadas funcionarem: saber analisar, se proteger, atualizar e não ser enganado.
