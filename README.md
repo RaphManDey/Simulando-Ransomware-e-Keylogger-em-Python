@@ -41,4 +41,4 @@ de não publicar ferramentas que possam ser reutilizadas para atacar terceiros.
 |---|---|
 | [`ransomware.md`](./ransomware.md) | Como o ransomware funciona, o que foi testado e o script estudado |
 | [`keylogger.md`](./keylogger.md) | Como o keylogger funciona, o que foi testado e as bibliotecas estudadas |
-| [defesa.md](./defesa.md) | 🚧 Em construção — reflexão sobre detecção, prevenção e MITRE ATT&CK |
+| [`defesa.md`](./defesa.md) | Reflexão sobre detecção, prevenção e MITRE ATT&CK |
