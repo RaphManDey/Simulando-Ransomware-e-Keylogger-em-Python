@@ -4,45 +4,45 @@ Nenhuma ferramenta protege sozinha. A ideia é a **defesa em profundidade**: vá
  
 ---
  
-## 🦠 1. Antivírus e EDR
+## 🦠 Antivírus e EDR
 - O antivírus detecta malware por **assinaturas** (ameaças já conhecidas) e por **heurística e comportamento** (atividades anormais).
 - O **EDR**, registra o que acontece nas máquinas e ajuda a investigar e isolar um computador comprometido.
  
 ---
  
-## 🔥 2. Firewall e tráfego de rede
+## 🔥 Firewall e tráfego de rede
 - Controla o que entra e sai da rede, com base em regras.
 - Precisa estar atualizado e bem configurado: bloquear por padrão e liberar só o necessário.
 - **IDS** detecta e alerta sobre tráfego suspeito; **IPS** também bloqueia.
  
 ---
  
-## 🤖 3. Inteligência artificial
+## 🤖 Inteligência artificial
 - Ajuda a identificar padrões anormais e pode bloquear ações ou configurações perigosas automaticamente.
 - Pode errar (falsos positivos e falsos negativos), por isso precisa de ajuste e revisão humana.
  
 ---
  
-## 🎭 4. Usuário e engenharia social
+## 🎭 Usuário e engenharia social
 - O usuário é um dos alvos mais explorados, pois pode ser enganado (phishing, ligações falsas, pretextos).
 - Desconfiar de urgência, links, anexos e pedidos de senha ou código.
 - Treinamentos frequentes e um canal fácil para reportar suspeitas.
  
 ---
  
-## 🔑 5. Controle de acesso
+## 🔑 Controle de acesso
 - Senhas fortes e únicas, com gerenciador de senhas.
 - **MFA** (autenticação multifator).
 - **Menor privilégio:** cada um acessa só o que precisa.
  
 ---
  
-## 🔄 6. Atualizações
+## 🔄 Atualizações
 - Manter sistema, programas, firmware e antivírus atualizados, priorizando falhas que já estão sendo exploradas.
  
 ---
  
-## 👁️ 7. Monitoramento de arquivos
+## 👁️ Monitoramento de arquivos
  
 Um ataque costuma deixar rastro antes de ser percebido "a olho nu": arquivos sendo criados, renomeados ou alterados em volume muito maior que o normal. É exatamente esse padrão que o monitoramento de arquivos em massa tenta pegar.
  
@@ -51,11 +51,11 @@ Um ataque costuma deixar rastro antes de ser percebido "a olho nu": arquivos sen
 - **Ferramentas comuns:** Wazuh (Linux/multiplataforma); no Windows, o próprio Sysmon mais regras de SIEM cumpre papel parecido.
 - **Logs e SIEM:** centralizam os eventos de várias máquinas em um só lugar, o que facilita enxergar um ataque que está acontecendo em vários pontos da rede ao mesmo tempo, e não só numa máquina isolada.
  
-**Recomendação prática:** monitorar pelo menos as pastas de documentos, servidores de arquivos e backups, definir um limite de "alterações por minuto" que dispare alerta, e revisar os alertas com frequência — um FIM que ninguém olha não protege nada.
+**Recomendações:** monitorar pelo menos as pastas de documentos, servidores de arquivos e backups, definir um limite de "alterações por minuto" que dispare alerta, e revisar os alertas com frequência — um FIM que ninguém olha não protege nada.
  
 ---
  
-## 💾 8. Backup offline
+## 💾 Backup offline
  
 Backup é a última linha de defesa: se todas as outras camadas falharem e os dados forem criptografados ou apagados, é o backup que permite recuperar tudo sem pagar resgate algum.
  
@@ -68,7 +68,7 @@ Backup é a última linha de defesa: se todas as outras camadas falharem e os da
  
 ---
  
-## 🧪 9. Análise de malware (Blue Team)
+## 🧪 Análise de malware (Blue Team)
 - Analisar somente em **sandbox** ou **máquina virtual isolada**, nunca na máquina de trabalho.
 - Desativar pastas compartilhadas e área de transferência, e cortar o acesso à internet e à rede local.
 - Criar um *snapshot* antes e restaurar depois.
@@ -77,7 +77,7 @@ Backup é a última linha de defesa: se todas as outras camadas falharem e os da
  
 ---
  
-## 🚨 10. Resposta a incidentes
+## 🚨 Resposta a incidentes
 - Preparar, detectar, conter, eliminar, recuperar e registrar as lições aprendidas.
  
 ---
