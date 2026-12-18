@@ -7,7 +7,7 @@ Este projeto é uma simulação educacional de ransomware, desenvolvida em Pytho
 O Fernet utiliza AES-128 no modo CBC para criptografar os dados e HMAC-SHA256 para verificar sua integridade e autenticidade. A recuperação dos arquivos depende da utilização da chave secreta correta.
 
 ## ⚙️ Estrutura do código
-O programa importa Fernet, responsável pelas operações criptográficas, e os, utilizado para verificar se o arquivo da chave já existe.
+O projeto importa Fernet, responsável pelas operações criptográficas, e os, utilizado para verificar se o arquivo da chave já existe.
 
 - `gerar_chave()`: cria uma chave secreta aleatória e a salva no arquivo `chave.key`.
 - `carregar_chave()`: lê esse arquivo e devolve a chave para uso nas operações.
@@ -23,4 +23,4 @@ No bloco principal, o programa verifica se chave.key existe e, se não existir, 
 - O arquivo original é sobrescrito sem backup.
 
 ## 📌 Resumo
-O programa demonstra a criptografia simétrica: a mesma chave secreta criptografa e descriptografa os dados.
+O projeto demonstra a criptografia simétrica: a mesma chave secreta criptografa e descriptografa os dados.
